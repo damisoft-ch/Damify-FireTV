@@ -1,4 +1,9 @@
 # Damify FireTV
+<p align="center">
+  <strong>🇩🇪 Deutsch</strong> |
+  <a href="README_EN.md">🇬🇧 English</a>
+</p>
+
 
 <p align="center">
   <img src="https://damisoft.ch/wp-content/uploads/2026/06/damify-icon-amazon-firetv-app-damisoft-stream-2026-original.png" width="180" alt="Damify FireTV">
